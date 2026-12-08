@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <!-- Required metadata in components.js. -->
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <!-- Javascript files -->
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<!-- Home page.  -->
+<body data-page="home">
+
+    <!-- Global header from the JS. -->
+    <header id="site-header"></header>
+
+    <!-- Main. -->
+    <main>
+        <!-- Hero. -->
+        <section class="hero">
+                <h1>3 Long Feet of Fruity Fun!</h1> <!-- Original slogan. -->
+                <p>Our retro rebirth is here! It's almost as if it's 1991 again, oh yeah</p>
+
+                <!-- 1991 commercial -->
+                <aside class="home-commercial">
+                    <iframe src="https://www.youtube.com/embed/4Od97sVsPxY?si=TQ-V9Pc_EcA3lJyG" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> <!-- Copy and pasted from Youtube. -->
+                </aside>
+        </section>
+
+        <!-- Alternate way to visit the shop.html page from the home page (index.html). -->
+        <section id="shop-selection">
+            <h2>Explore Our Returning Original Flavours: </h2>
+            <!-- CARDS. Each card takes you to it's respective product page. -->
+            <!-- Product one (Strawberry). -->
+            <div class="card-container">
+                <a href="productPageOne.html">
+                    <!-- Takes you to first product. -->
+                    <article class="card">
+                        <!-- First card. All in the same class. -->
+                        <img src="img/strawberry.jpg" alt="Strawberry Flavour Image"> <!-- Product picture. -->
+                        <h3>Strawberry</h3> <!-- Product name. -->
+                        <p>One of three original flavours! Here for a limited time!</p>
+                    </article>
+                </a>
+                <!-- Product two (Cherry) -->
+                <a href="productPageTwo.html">
+                    <!-- Takes you to second product. -->
+                    <article class="card">
+                        <!-- Second card. All in the same class. -->
+                        <img src="img/cherry.jpg" alt="Cherry Flavour Image"> <!-- Product picture. -->
+                        <h3>Cherry</h3> <!-- Product name. -->
+                        <p>One of three original flavours! Here for a limited time!</p>
+                    </article>
+                </a>
+                <!-- Product three (Tropp) -->
+                <a href="productPageThree.html">
+                    <!-- Takes you to third product. -->
+                    <article class="card">
+                        <!-- Third card. All in the same class. -->
+                        <img src="img/tropicalpunch.jpg" alt="Tropical Punch Flavour Image"> <!-- Product picture. -->
+                        <h3>Tropical Punch</h3> <!-- Product name. -->
+                        <p>One of three original flavours! Here for a limited time!</p>
+                    </article>
+                </a>
+            </div>
+        </section>
+
+        <!-- Alternate way to visit the contact.html page from the home page (index.html) -->
+        <section id="home-contact">
+            <h2>Any questions? Connect With Us!</h2>
+            <h3><a href="contact.html" class="contact-button">Come Contact Us Here</a></h3> <!-- Takes you to the contact page. -->
+        </section>
+
+    </main>
+
+    <!-- Global footer from the JS. -->
+    <footer id="site-footer"></footer>
+
+</body>
+</html>

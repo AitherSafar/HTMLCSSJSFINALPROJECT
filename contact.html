@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Required global metadata in JS. -->
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <!-- Javascript files -->
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+    <!-- CONTACT US PAGE -->
+<body data-page="contact"> <!-- Contact page. -->
+
+    <header id="site-header"></header> <!-- The global header. -->
+
+    <main>
+        <section class="page-intro"> <!-- Contact information. -->
+            <h1>Contact Us</h1>
+            <p>General Mills, Inc</p>
+            <p>Minneapolis, MN 55426</p>
+            <p>Call us at 1-800-231-0308</p>
+            <p>Email us at fruitbythefoot@gmail.com</p>
+        </section>
+
+        <section id="stay-updated"> <!-- Form that the user will fill out to opt in to staying up to date about what's going on with Fruit by the Foot. ' -->
+        <h2>Submit this form to stay up to date on our latest news and sales: </h2>
+
+        <form id="stay-updated-form" novalidate>
+            <p>
+                <label for="user-name">Name</label> <!-- User puts their name here. -->
+                <input id="user-name" name="name" type="text">
+            </p>
+
+            <p>
+                <label for="user-email">Email</label> <!-- User puts their email here. -->
+                <input id="user-email" name="email" type="email">
+            </p>
+
+            <p>
+                <label for="user-phone">Phone Number</label> <!-- User puts their phone number here. -->
+                <input id="user-phone" name="phone" type="tel">
+            </p>
+
+            <p>
+                <label for="extra-input">Any Additional Comments?</label> <!-- User puts any extra stuff they want to say here. -->
+                <textarea id="extra-input" name="extra" rows="5" maxlength="500"></textarea>
+                <span class="count-line"><span id="char-count">0</span> / 200 characters</span>
+            </p>
+
+            <button type="submit">Submit</button> <!-- Button to submit the response. -->
+            <p id="form-message" class="message" role="status"></p>
+        </form>
+    </section>
+
+    </main>
+
+    <footer id="site-footer"></footer> <!-- Global footer. -->
+
+</body>
+</html>
