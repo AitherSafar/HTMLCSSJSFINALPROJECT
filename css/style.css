@@ -1,0 +1,384 @@
+﻿*{ /* Entire site sizing. */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body CSS, the default when a specific style isn't specified. */
+body {
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.6;
+    color: #2b2118;
+    background-color: #9dff70;
+}
+/* Main sizing stuff. */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Global Header (createHeader). */
+#site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background-color: #40a313;
+}
+/*The Fruit by the Foot logo in the header.*/
+.logo {
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+    .logo img {
+        height: 10rem;
+        max-width: 100%;
+        height: auto;
+    }
+
+/* Styling site menu. */
+#site-header menu {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+/* Words in the header/navigation styling. */
+#site-header a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 2rem;
+}
+
+    /* Emphasis for the page we're on. Makes the text bold, and adds an outline with text-shadow. */
+#site-header a[aria-current="page"] {
+    font-weight: bold;
+    text-shadow: -2px -3px 0 #09154f, 
+    3px -2px 0 #09154f, 
+    -2px 3px 0 #09154f, 
+     3px 3px 0 #09154f;
+     /*I found this online (https://www.geeksforgeeks.org/css/how-to-add-text-outline-with-css/), it uses text-shadow to add a small outline to any text. I am using it because it makes the font I'm using look really similar to the Fruit by the Foot logo.*/
+    }
+
+/*The hero.*/
+.hero {
+    padding: 80px 0;
+    text-align: center;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/048/412/729/large_2x/mix-fruits-on-transparent-backdrop-free-png.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* https://stackoverflow.com/questions/50704281/how-to-add-a-background-image-to-a-section-css -I did a little research and found this way to add background images, for some reason it wasn't working when I tried to use a jpg from my folder. */
+    
+    h1 { /* 1991 slogan. */
+        font-size: 2.8rem;
+        margin-bottom: 12px;
+        color: #ffffff;
+        text-shadow: -2px -3px 0 #09154f, 3px -2px 0 #09154f, -2px 3px 0 #09154f, 3px 3px 0 #09154f;
+    }
+
+    p { /* Extra little line of text to go with the slogan. */
+        color: #ffffff;
+        text-shadow: -2px -3px 0 #09154f, 3px -2px 0 #09154f, -2px 3px 0 #09154f, 3px 3px 0 #09154f;
+        font-size: 1.2rem;
+        margin-bottom: 12px;
+    }
+}
+/* Commerical on the home page. */
+.home-commercial {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+
+    iframe {
+        width: 560px;
+        height: 315px;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9; /* Makes sure it will always be this size ratio. */
+    }
+}
+
+.page-intro { /* Page intros, giving every intro a consistent look. */
+    padding: 60px 0 40px;
+}
+
+    .page-intro h1 {
+        margin-bottom: 16px;
+        color: #ffffff;
+        text-shadow: -2px -2px 0 #09154f, 
+        2px -2px 0 #09154f, 
+        -2px 2px 0 #09154f, 
+        2px 2px 0 #09154f;
+    }
+
+    .page-intro p {
+        font-family: NotoSans,sans-serif;
+        font-size: 1.2rem;
+        margin-bottom: 12px;
+        max-width: 640px;
+    }
+
+.about-commercial { /* Commercial on the about page. */
+    margin-bottom: 2rem;
+
+    h2 { /* Header for the commercial. */
+        font-size: 2rem;
+        color: #ffffff;
+        text-shadow: -2px -2px 0 #09154f, 2px -2px 0 #09154f, -2px 2px 0 #09154f, 2px 2px 0 #09154f;
+    }
+
+    iframe {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 560px;
+        height: 315px;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        }
+    }
+     /* Information styling for all the product pages. */
+    .product-info {
+        font-family: NotoSans,sans-serif;
+        font-size: 1rem;
+        align-items: center;
+
+        img { /* Sizing and placement for all the product images, so every product page has an image that's the same size and in the center. */
+            height: 250px;
+            width: 100%;
+            max-width: 450px;
+            margin-bottom: 16px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        p {
+            margin-bottom: 14px;
+        }
+    }
+    /* Homepage shop section. */
+#shop-selection {
+    margin-top: 50px;
+    text-align: center;
+    margin-bottom: 100px;
+
+    h1 { /* h1 on the shop.html. */
+        color: #ffffff;
+        text-shadow: -2px -3px 0 #09154f, 3px -2px 0 #09154f, -2px 3px 0 #09154f, 3px 3px 0 #09154f;
+    }
+
+    h2 { /* "Shop Here" on the index.html and "Explore Our Returning Original Flavours:" on shop.html. */
+        font-size: 2rem;
+        color: #ffffff;
+        text-shadow: -2px -3px 0 #09154f, 3px -2px 0 #09154f, -2px 3px 0 #09154f, 3px 3px 0 #09154f;
+    }
+
+    h3 { /* Font on the cards, specifically the product names. */
+        font-size: 2rem;
+        text-shadow: -2px -2px 0 #09154f, 2px -2px 0 #09154f, -2px 2px 0 #09154f, 2px 2px 0 #09154f;
+    }
+
+    p { /* Font on the cards, specifically the product descriptions. */
+        font-family: NotoSans,sans-serif;
+        font-size: 1.2rem;
+        margin-bottom: 12px;
+        color: #09154f;
+    }
+
+    a { /* Removes that ugly link underline. */
+        text-decoration: none;
+    }
+}
+    /* Cards */
+    .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    /* Styling for all cards, so they're all the same size. */
+    .card {
+        flex: 1;
+        padding: 24px;
+        background-color: #40a313;
+        border-radius: 8px;
+        margin-bottom: 8px;
+        color: #d8ddd5;
+        height: 330px;
+        width: 305px;
+        max-width: 100%;
+        border: 2px solid #d8ddd5;
+        cursor: pointer;
+        transition: border-color 0.2s, background-color 0.2s;
+        /* Images on all cards, so they're all the same size. */
+        img {
+            height: 150px;
+            width: 100%;
+            max-width: 250px;
+        }
+    }
+
+        .card:hover { /* Card outlines red/pink when hovered over. */
+            border-color: #ce6042;
+        }
+        /* Contact page. */
+    #home-contact {
+        margin-top: 100px;
+        text-align: center;
+        margin-bottom: 100px;
+        color: #ffffff;
+        font-size: 2rem;
+        text-shadow: -2px -2px 0 #09154f, 
+        2px -2px 0 #09154f, 
+       -2px 2px 0 #09154f, 
+        2px 2px 0 #09154f;
+    }
+    /* The form on the contact page. */
+    #stay-updated {
+        h2 {
+            font-size: 1.7rem;
+            color: #ffffff;
+            text-shadow: -2px -2px 0 #09154f, 
+            2px -2px 0 #09154f, 
+            -2px 2px 0 #09154f, 
+            2px 2px 0 #09154f;
+        }
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 1.2rem;
+        color: #09154f;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        padding: 15px;
+        font-size: 1rem;
+        font-family: NotoSans,sans-serif;
+        border: 2px solid #b9c2b6;
+        border-radius: 6px;
+    }
+
+    input:focus,
+    textarea:focus {
+        outline: none;
+        border-color: #1f4d36;
+    }
+
+    /* Character count. */
+    .count-line {
+        display: block;
+        text-align: right;
+        font-size: 0.9rem;
+        color: #ce6042;
+    }
+
+    /* Kicks in when the limit is close. Turns red */
+    .count-line.warning {
+        color: #b60000;
+        font-weight: bold;
+    }
+    /* Every button styling, for consistency. */
+    button {
+        font-family: NotoSans,sans-serif;
+        font-size: 1rem;
+        padding: 10px 18px;
+        border: none;
+        border-radius: 6px;
+        background-color: #ffffff;
+        color: #09154f;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        margin-bottom: 1rem;
+    }
+
+    /* Hover effect. */
+    button:hover {
+        background-color: #ce6042;
+    }
+
+    /*  Global Footer (createFooter). */
+    #site-footer {
+        font-family: NotoSans,sans-serif;
+        padding: 32px 20px;
+        text-align: center;
+        background-color: #40a313;
+        font-size: 0.9rem;
+        color: #ffffff;
+    }
+    /* Sizing for smaller devices. I'd prefer to use clamp but this is what we did in class so I should probably do this. */
+    /* 768px (Tablets or smaller laptops). */
+    @media screen and (max-width: 768px) {
+        #site-header {
+            flex-direction: column;
+            padding: 16px 20px;
+            gap: 12px;
+        }
+
+        .logo img {
+            height: 6.5rem;
+        }
+
+        #site-header menu {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        #site-header a {
+            font-size: 1.5rem;
+        }
+
+        .card {
+            max-width: 100%;
+            height: auto
+        }
+    }
+    /* 480px and smaller (Phones). */
+    @media screen and (max-width: 480px) {
+        .logo img {
+            height: 5rem;
+        }
+
+        #site-header a {
+            font-size: 1.25rem;
+        }
+
+        .hero {
+            padding: 40px 0;
+        }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+        .page-intro {
+            padding: 30px 0 20px;
+        }
+
+        #shop-selection {
+            margin-top: 30px;
+            margin-bottom: 50px;
+        }
+
+        #home-contact {
+            margin-top: 50px;
+            margin-bottom: 50px;
+            font-size: 1.5rem;
+        }
+
+        .card {
+            max-width: 100%;
+            height:auto
+        }
+    }
